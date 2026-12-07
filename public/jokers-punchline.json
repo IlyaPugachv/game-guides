@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "slug": "jokers-punchline",
+  "revision": 2,
+  "updatedAt": "2026-12-07T13:55:42.972Z",
+  "pageURL": "https://daily-punchline-guide.brawnypig4096.chatgpt.site/",
+  "useReserve": false,
+  "content": {
+    "name": "Joker’s Punchline",
+    "title": "Daily Punchline",
+    "heading": "How to play",
+    "intro": "Read the setup and pick one of three endings. Your first tap locks in your answer for the day.",
+    "example": {
+      "label": "Try spotting the wordplay",
+      "question": "Why did the curtain take a bow?",
+      "answer": "It was drawn to the applause."
+    },
+    "sections": [
+      {
+        "heading": "Keep your streak going",
+        "body": "Get the answer right on consecutive days to build a winning streak. A wrong answer or a skipped day breaks the streak."
+      },
+      {
+        "heading": "Come back at midnight",
+        "body": "A new round starts at midnight on your device. Until then, tap Daily Punchline to see today’s answer. Open Recent results to revisit your last 30 rounds."
+      }
+    ],
+    "faq": [
+      {
+        "question": "Can I play offline?",
+        "answer": "Yes. If today’s joke hasn’t been saved and the online collection is unavailable, you’ll get a joke from the tour. Use the audience’s clue to pick the ending."
+      },
+      {
+        "question": "Does reading this guide count as a try?",
+        "answer": "No. Only choosing an ending in the daily round uses your attempt."
+      }
+    ],
+    "theme": "plum"
+  }
+}
