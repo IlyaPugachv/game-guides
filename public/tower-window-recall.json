@@ -1,0 +1,44 @@
+{
+  "schema": 1,
+  "slug": "tower-window-recall",
+  "revision": 2,
+  "updatedAt": "2026-12-08T10:12:26.069Z",
+  "pageURL": "https://daily-punchline-guide.brawnypig4096.chatgpt.site/guides/tower-window-recall",
+  "useReserve": false,
+  "content": {
+    "name": "Tower Window Recall",
+    "title": "Tower Window Recall",
+    "heading": "Remember the lights",
+    "intro": "Watch the gold windows. When they go dark, tap the same windows and press Check.",
+    "example": {
+      "label": "Try a pattern",
+      "question": "Which two windows lit up?",
+      "answer": "Tap the top left and bottom right, then press Check."
+    },
+    "sections": [
+      {
+        "heading": "Follow the light",
+        "body": "In Light Sequence, tap each window in the order it flashed. If a window lights up twice, tap it twice."
+      },
+      {
+        "heading": "Fix a mistake",
+        "body": "In Window Recall, tap a marked window again to unmark it. In Light Sequence, Undo removes your last step. Clear lets you start your answer over."
+      },
+      {
+        "heading": "Choose the gold signals",
+        "body": "In Signal Focus, remember the gold circles and ignore the blue diamonds. When the shapes disappear, tap only the spots where gold circles appeared."
+      }
+    ],
+    "faq": [
+      {
+        "question": "Do I have to rush?",
+        "answer": "Take your time. There is no timer while you answer. The game checks your answer only when you tap Check."
+      },
+      {
+        "question": "Where can I practise?",
+        "answer": "In How to Play, tap Open Guided Practice. You can hide the pattern when you are ready or step through a sequence one flash at a time."
+      }
+    ],
+    "theme": "midnight"
+  }
+}
