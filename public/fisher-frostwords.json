@@ -1,0 +1,44 @@
+{
+  "schema": 1,
+  "slug": "fisher-frostwords",
+  "revision": 2,
+  "updatedAt": "2026-12-09T10:54:45.029Z",
+  "pageURL": "https://daily-punchline-guide.brawnypig4096.chatgpt.site/guides/fisher-frostwords",
+  "useReserve": false,
+  "content": {
+    "name": "Fisher Frostwords",
+    "title": "Fisher Frostwords",
+    "heading": "One letter, two clues",
+    "intro": "Open First Frost in Frostbank. Tap Clues and choose 1 Across. Read the clue below the grid, then type on the letter keys. The cursor moves one square with each letter.",
+    "example": {
+      "label": "First Frost · 1 Across",
+      "question": "A hard, natural piece of mineral material",
+      "answer": "Type ROCK across. Its R also starts RIPPLE, the answer to “A small wave spreading across water.” Open Clues, switch to Down and choose 1 Down. With R already on the grid, the cursor starts on the next empty square."
+    },
+    "sections": [
+      {
+        "heading": "Turn at a crossing",
+        "body": "Look at the highlighted word before typing. To switch between Across and Down without opening Clues, tap a shared square, then tap it again while it is selected. Both words use the same letter."
+      },
+      {
+        "heading": "Bring a perch back to camp",
+        "body": "Fill every word correctly to open the next stop. Finish the third Frostbank crossword to add the perch to your collection. Any medal counts."
+      }
+    ],
+    "faq": [
+      {
+        "question": "The grid is full. Which word needs work?",
+        "answer": "Tap Check. Word Check groups the clues as Incorrect, Incomplete or Correct. Choose an incorrect word, tap the square you want to change and type its replacement. Check is free."
+      },
+      {
+        "question": "What does Reveal do to my medal?",
+        "answer": "Reveal fills and locks the first empty or incorrect square in the selected word. Finish with no reveals for Gold, one or two for Silver, or three or more for Bronze."
+      },
+      {
+        "question": "Can I finish this crossword later?",
+        "answer": "Save your progress when leaving the grid. Choose Resume Crossword on Home to return to your letters and your place."
+      }
+    ],
+    "theme": "ocean"
+  }
+}
