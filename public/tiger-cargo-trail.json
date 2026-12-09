@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "slug": "tiger-cargo-trail",
+  "revision": 2,
+  "updatedAt": "2026-12-09T11:00:29.419Z",
+  "pageURL": "https://daily-punchline-guide.brawnypig4096.chatgpt.site/guides/tiger-cargo-trail",
+  "useReserve": false,
+  "content": {
+    "name": "Tiger Cargo Trail",
+    "title": "Tiger Cargo Trail",
+    "heading": "Land your first crate",
+    "intro": "In Fern Clearing, look for the dock marked with four corners and a diamond. Stand behind the crate and use the direction pad to push it onto that square.",
+    "example": {
+      "label": "First Delivery",
+      "question": "The tiger, crate and empty dock line up from left to right. Which arrow completes the delivery?",
+      "answer": "Tap Right once. The tiger takes the crate’s old square and the crate lands on the dock. One move completes this board at par."
+    },
+    "sections": [
+      {
+        "heading": "Check the square beyond",
+        "body": "Every step or push uses one move. You can push one crate at a time. A wall or another crate blocks the push and leaves your move count alone."
+      },
+      {
+        "heading": "Keep a way behind the crate",
+        "body": "You can push a crate, but you cannot pull it. Before pushing against a wall, check where the tiger can stand for the next push. Tap Undo to take back a move and get it back in your budget."
+      }
+    ],
+    "faq": [
+      {
+        "question": "Does Plan spend any moves?",
+        "answer": "Plan lets you preview up to four directions. Close it and enter the moves yourself; the preview leaves your crate and move count where they were."
+      },
+      {
+        "question": "Does each crate have its own dock?",
+        "answer": "Any crate can fill any dock. You can push a docked crate again if you need room. Finish with all the docks occupied at the same time."
+      }
+    ],
+    "theme": "forest"
+  }
+}
