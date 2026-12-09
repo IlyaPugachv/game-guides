@@ -1,0 +1,44 @@
+{
+  "schema": 1,
+  "slug": "mega-tile-twist",
+  "revision": 2,
+  "updatedAt": "2026-12-09T10:42:16.390Z",
+  "pageURL": "https://daily-punchline-guide.brawnypig4096.chatgpt.site/guides/mega-tile-twist",
+  "useReserve": false,
+  "content": {
+    "name": "Mega Tile Twist",
+    "title": "Mega Tile Twist",
+    "heading": "Light the first gate",
+    "intro": "Find the gold source on the left. Tap a channel to turn it a quarter turn clockwise. When its opening meets the next tile, light can cross their shared edge.",
+    "example": {
+      "label": "First Light",
+      "question": "Look across the second row. The first and third channels point across the board. Which two are blocking the light?",
+      "answer": "Tap the second and fourth tiles in that row once each, then tap Test. All four channels line up from the source to the gate. Two turns earn three stars."
+    },
+    "sections": [
+      {
+        "heading": "Follow the light",
+        "body": "Test traces the path from the source. If the light stops early, look at the last lit tile and its neighbour. Turn a channel so the two openings face each other, then test again. Testing costs no turns."
+      },
+      {
+        "heading": "Check every powered branch",
+        "body": "A junction sends light through all three openings. Match each opening with the next channel or close the branch with an end cap. The gate must be on, every crystal lit and every powered opening connected."
+      }
+    ],
+    "faq": [
+      {
+        "question": "The gate is on. Why is the level still open?",
+        "answer": "Check Crystals and Open ends after a test. Follow any branch that misses a crystal or ends at a gap. Tiles outside the powered path can stay as they are."
+      },
+      {
+        "question": "What if a tile will not turn?",
+        "answer": "A padlock marks a fixed channel. Turn its neighbours so their openings meet the fixed tile."
+      },
+      {
+        "question": "Can I take back a turn?",
+        "answer": "Undo restores the last tile and gives the turn back. If a test fails after your last turn, choose Undo Last Turn to keep working on the same board."
+      }
+    ],
+    "theme": "plum"
+  }
+}
