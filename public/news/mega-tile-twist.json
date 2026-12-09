@@ -1,0 +1,29 @@
+{
+  "startsAt": "2026-12-09T00:00:00Z",
+  "items": [
+    {
+      "title": "The Daily Spark pays in shards",
+      "body": "Earn two or three stars in the Daily Spark to collect 60 shards. You can claim the reward once a day."
+    },
+    {
+      "title": "A new look for your board",
+      "body": "Spend the shards from your completed paths in the Workshop. Once you unlock a board style, it stays in your collection."
+    },
+    {
+      "title": "Start at a fixed tile",
+      "body": "A fixed channel already points the right way. Follow its open sides to decide how to turn the tiles beside it."
+    },
+    {
+      "title": "One more branch to close",
+      "body": "A junction sends light in three directions. If one branch leads away from the gate, look for an end cap to finish it."
+    },
+    {
+      "title": "Try the path before you turn",
+      "body": "Testing your circuit costs no turns. Trace the light from the source to see which crystal still needs a connection."
+    },
+    {
+      "title": "Another star on a familiar path",
+      "body": "Revisit a completed level and look for a shorter solution. Each new best star earns another 20 shards."
+    }
+  ]
+}
